@@ -1,0 +1,38 @@
+# ---- Build outputs (Keil / armcc) ----
+/Objects/
+/Listings/
+*.axf
+*.o
+*.d
+*.crf
+*.lnp
+*.map
+*.dep
+*.htm
+*.lst
+*.iex
+*.sct.bak
+*.asm
+
+# ---- GCC build output ----
+/gcc/output/
+/gcc/all
+
+# ---- Keil per-user files ----
+*.uvguix.*
+*.uvoptx
+
+# ---- RTE backups ----
+*.base@*
+
+# ---- bin/: keep only the ready-to-flash artefacts ----
+/bin/*
+!/bin/app_ota.hex
+!/bin/app_ota.bin
+!/bin/simpleBlePeripheral_phy6222.hexf
+!/bin/ota_receiver.hexf
+
+# ---- OS junk ----
+Thumbs.db
+desktop.ini
+.DS_Store
